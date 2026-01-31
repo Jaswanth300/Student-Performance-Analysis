@@ -15,6 +15,14 @@ df["Result"] = df["Average"].apply(lambda x: "Pass" if x >= 50 else "Fail")
 
 print("\nPass/Fail Count:")
 print(df["Result"].value_counts())
+# Pass / Fail visualization
+df["Result"].value_counts().plot(
+    kind="bar",
+    title="Pass vs Fail Count",
+    color=["green", "red"]
+)
+plt.ylabel("Number of Students")
+plt.show()
 
 # Subject-wise average
 subjects_avg = df[["Maths", "Physics", "Chemistry"]].mean()
