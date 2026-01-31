@@ -13,3 +13,10 @@ It calculates average marks, subject-wise performance, and visualizes results us
 - Subject-wise analysis
 - Pass/Fail analysis
 - Data visualization
+
+## Dataset
+The dataset contains student marks in subjects like Maths, Physics, and Chemistry.
+
+## Output
+- Console-based analysis
+- Subject-wise average marks bar graph
